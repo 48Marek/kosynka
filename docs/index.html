@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Косинка</title>
+<meta name="claude:search" content="Пасянс косинка (Klondike solitaire) українською для телефона. Карти ходять тапом або перетягуванням, є скасування, підказки, автозавершення та статистика. Чотири сорочки на вибір: шосейний велосипед, Львів, гітара й квітчаста хустка. Прогрес партії показує велосипедист на профілі траси 108 км.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f5060">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Косинка">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Косинка</h1><span id="moves"></span></header>
+<main id="board" aria-label="Ігровий стіл"></main>
+<p id="say" role="status"></p>
+<button id="finish" hidden>Завершити гру</button>
+<div id="ride" role="img" aria-label="Прогрес партії">
+  <svg viewBox="0 0 108 48" preserveAspectRatio="none"><path id="hill"/><path id="done"/></svg>
+  <div id="rider"><svg viewBox="0 0 30 20"><circle cx="6" cy="14.500" r="4.500"/><circle cx="24" cy="14.500" r="4.500"/><path d="M6 14.500 11 8h9l4 6.500M11 8l3 6.500L20 8M12 7l5-5 4 4M14 14.500l2-5-4-3"/><circle cx="19.500" cy="0" r="1.300"/></svg></div>
+  <span id="km"></span>
+</div>
+<nav>
+  <button id="undo"><svg viewBox="0 0 24 24"><path d="M9 5 4 10l5 5M4 10h10a5 5 0 0 1 0 10h-3"/></svg>Скасувати</button>
+  <button id="hint"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V15h7v-1.1A6 6 0 0 0 12 3z"/></svg>Підказка</button>
+  <button id="open"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Гра</button>
+</nav>
+<dialog id="menu" aria-labelledby="menu-title">
+  <h2 id="menu-title">Гра</h2>
+  <button id="new1" class="main">Нова гра, по 1 карті</button>
+  <button id="new3">Нова гра, по 3 карти</button>
+  <button id="again">Ця сама роздача спочатку</button>
+  <fieldset class="looks"><legend>Сорочка й стіл</legend>
+    <button data-pick="shose"><img src="back-shose.svg" alt="">Шосе</button>
+    <button data-pick="lviv"><img src="back-lviv.svg" alt="">Львів</button>
+    <button data-pick="guitar"><img src="back-guitar.svg" alt="">Гітара</button>
+    <button data-pick="hustka"><img src="back-hustka.svg" alt="">Хустка</button>
+  </fieldset>
+  <label><input type="checkbox" id="low">Колода й бази внизу, ближче до пальця</label>
+  <dl>
+    <div><dd id="s-played"></dd><dt>зіграно</dt></div>
+    <div><dd id="s-won"></dd><dt>виграно</dt></div>
+    <div><dd id="s-streak"></dd><dt>серія</dt></div>
+    <div><dd id="s-best"></dd><dt>найменше ходів</dt></div>
+  </dl>
+  <p id="install">Щоб грати як у додаток, відкрий сторінку в Safari й вибери «Поділитися» → «На початковий екран».</p>
+  <button id="close">Закрити</button>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

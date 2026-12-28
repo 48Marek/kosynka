@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 146"><defs><clipPath id="c"><rect width="100" height="146" rx="12"/></clipPath></defs><g clip-path="url(#c)"><rect width="100" height="146" fill="#ff8a5c"/>
+<circle cx="66" cy="40" r="15" fill="#ffe14d"/>
+<path d="M0 72 22 44 38 60 58 36 78 58 100 42V146H0z" fill="#1f7a86"/>
+<path d="M0 86Q28 62 54 78T100 70V146H0z" fill="#125663"/>
+<rect y="116" width="100" height="30" fill="#0c2e3a"/><path d="M4 128H96" stroke="#ffe14d" stroke-width="2.6" stroke-dasharray="11 7"/>
+<g transform="translate(27 100)"><circle r="17.5" fill="#0c2e3a" fill-opacity=".35" stroke="#fff" stroke-width="3.2"/><g stroke="#fff" stroke-width=".7" opacity=".75"><g transform="rotate(0)"><path d="M0-17V17"/></g><g transform="rotate(60)"><path d="M0-17V17"/></g><g transform="rotate(120)"><path d="M0-17V17"/></g><g transform="rotate(180)"><path d="M0-17V17"/></g><g transform="rotate(240)"><path d="M0-17V17"/></g><g transform="rotate(300)"><path d="M0-17V17"/></g></g><circle r="2.4" fill="#fff"/></g><g transform="translate(73 100)"><circle r="17.5" fill="#0c2e3a" fill-opacity=".35" stroke="#fff" stroke-width="3.2"/><g stroke="#fff" stroke-width=".7" opacity=".75"><g transform="rotate(0)"><path d="M0-17V17"/></g><g transform="rotate(60)"><path d="M0-17V17"/></g><g transform="rotate(120)"><path d="M0-17V17"/></g><g transform="rotate(180)"><path d="M0-17V17"/></g><g transform="rotate(240)"><path d="M0-17V17"/></g><g transform="rotate(300)"><path d="M0-17V17"/></g></g><circle r="2.4" fill="#fff"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M27 100 40 77M27 100H46" stroke="#ff3d5a" stroke-width="3"/>
+<path d="M46 100 38 73M40 78H64M46 100 65 83" stroke="#ff3d5a" stroke-width="4.4"/>
+<path d="M63 74 66 85 73 100" stroke="#ff3d5a" stroke-width="3.6"/>
+<path d="M32 71.5H44M63 73H70Q77 73 76 79T68 84" stroke="#0c1a20" stroke-width="3.6"/>
+<circle cx="46" cy="100" r="5.4" stroke="#ffe14d" stroke-width="2.6"/><path d="M46 100 51 109M48 109.500H55" stroke="#0c1a20" stroke-width="2.600"/></g>
+<rect x="5.5" y="5.5" width="89" height="135" rx="7.5" fill="none" stroke="#fff" stroke-width="3" /></g></svg>
